@@ -1,0 +1,166 @@
+{
+	"connections": [
+		{
+			"from": "tex3d_apply",
+			"from_port": 0,
+			"to": "Material",
+			"to_port": 0
+		},
+		{
+			"from": "image",
+			"from_port": 0,
+			"to": "tex3d_from2d",
+			"to_port": 0
+		},
+		{
+			"from": "tex3d_translate",
+			"from_port": 0,
+			"to": "tex3d_apply",
+			"to_port": 2
+		},
+		{
+			"from": "tex3d_from2d",
+			"from_port": 0,
+			"to": "tex3d_rotate",
+			"to_port": 0
+		},
+		{
+			"from": "tex3d_rotate",
+			"from_port": 0,
+			"to": "tex3d_scale",
+			"to_port": 0
+		},
+		{
+			"from": "tex3d_scale",
+			"from_port": 0,
+			"to": "tex3d_translate",
+			"to_port": 0
+		}
+	],
+	"label": "Graph",
+	"longdesc": "",
+	"name": "@Node@430",
+	"node_position": {
+		"x": 0.0,
+		"y": 0.0
+	},
+	"nodes": [
+		{
+			"export_paths": {
+
+			},
+			"name": "Material",
+			"node_position": {
+				"x": 343.339630126953,
+				"y": -396.308013916016
+			},
+			"parameters": {
+				"albedo_color": {
+					"a": 1.0,
+					"b": 1.0,
+					"g": 1.0,
+					"r": 1.0,
+					"type": "Color"
+				},
+				"ao": 1.0,
+				"depth_scale": 0.5,
+				"emission_energy": 1.0,
+				"flags_transparent": true,
+				"metallic": 0.0,
+				"normal": 1.0,
+				"roughness": 1.0,
+				"size": 11,
+				"sss": 1.0
+			},
+			"seed_int": 0,
+			"type": "material"
+		},
+		{
+			"name": "image",
+			"node_position": {
+				"x": -913.322021484375,
+				"y": -424.524383544922
+			},
+			"parameters": {
+				"clamp": true,
+				"fix_ar": false,
+				"image": "C:/Users/Moham/Desktop/godot/cresent-moon/textures/hexes/httpssteamusercontentaakamaihdnetugc1884210591947799628FCC157FFD834DDCB952B9CC815D5092E49CE2BA0.jpg"
+			},
+			"seed_int": 0,
+			"type": "image"
+		},
+		{
+			"name": "tex3d_apply",
+			"node_position": {
+				"x": 63.7454490661621,
+				"y": -384.152191162109
+			},
+			"parameters": {
+
+			},
+			"seed_int": 0,
+			"type": "tex3d_apply2"
+		},
+		{
+			"name": "tex3d_from2d",
+			"node_position": {
+				"x": -714.956604003906,
+				"y": -398.761657714844
+			},
+			"parameters": {
+
+			},
+			"seed_int": 0,
+			"type": "tex3d_from2d"
+		},
+		{
+			"generic_size": 1,
+			"name": "tex3d_translate",
+			"node_position": {
+				"x": -306.300689697266,
+				"y": -387.450347900391
+			},
+			"parameters": {
+				"x": 0.25,
+				"y": 0.25,
+				"z": 0.0
+			},
+			"seed_int": 0,
+			"type": "tex3d_translate"
+		},
+		{
+			"generic_size": 1,
+			"name": "tex3d_rotate",
+			"node_position": {
+				"x": -690.862060546875,
+				"y": -287.413635253906
+			},
+			"parameters": {
+				"ax": 0.0,
+				"ay": 0.0,
+				"az": 30.0
+			},
+			"seed_int": 0,
+			"type": "tex3d_rotate"
+		},
+		{
+			"generic_size": 1,
+			"name": "tex3d_scale",
+			"node_position": {
+				"x": -427.543579101562,
+				"y": -248.761383056641
+			},
+			"parameters": {
+				"s": 0.5
+			},
+			"seed_int": 0,
+			"type": "tex3d_scale"
+		}
+	],
+	"parameters": {
+
+	},
+	"seed_int": 0,
+	"shortdesc": "",
+	"type": "graph"
+}
