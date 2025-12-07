@@ -6,7 +6,7 @@ public abstract partial class HexGridMap : Node3D
 
     protected const float circumcircleRadius = 1.00f;
     protected float heightBetweenHexes = (float) Math.Sqrt(3) * circumcircleRadius;
-    protected float widthBetweenHexes = circumcircleRadius;
+    protected float widthBetweenHexes = (float) (circumcircleRadius * 1.5);
 
     public abstract void generateGrid();
 

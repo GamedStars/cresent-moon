@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=3 uid="uid://c44qe3i076imm"]
 
-[ext_resource type="Script" uid="uid://bsxb06ne0cb50" path="res://scripts/controllers/HexMapController.gd" id="1_yqjtg"]
+[ext_resource type="Script" uid="uid://b3csyub31kdnn" path="res://scripts/controllers/HexMapController.cs" id="1_yqjtg"]
 [ext_resource type="Script" uid="uid://cbbtb0h0b1p56" path="res://scripts/camera.gd" id="2_lnu2h"]
 
 [sub_resource type="Environment" id="Environment_uwrxv"]

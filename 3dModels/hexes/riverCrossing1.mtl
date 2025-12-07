@@ -1,4 +1,4 @@
-# Blender 4.5.1 LTS MTL File: 'blenderProj.blend'
+# Blender 5.0.0 MTL File: 'blenderProj.blend'
 # www.blender.org
 
 newmtl Base_Side_Color
@@ -19,4 +19,4 @@ Ke 0.000000 0.000000 0.000000
 Ni 1.500000
 d 1.000000
 illum 2
-map_Kd C:/Users/Moham/Desktop/godot/cresent-moon/textures/hexes/riverCrossing.jpg
+map_Kd C:/Users/Moham/Desktop/CresentMoon/cresent-moon/textures/hexes/riverCrossing1.jpg
